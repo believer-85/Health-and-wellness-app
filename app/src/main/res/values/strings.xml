@@ -1,0 +1,41 @@
+<resources>
+    <string name="app_name">WellnessApp_Macdonald</string>
+    <string name="meditation">
+       Key Health Benefits of Meditation\n
+       1. Reduced Stress and Anxiety: Meditation lowers cortisol levels and calms the nervous system, helping to manage anxiety, depression, and panic.\n
+       2. Enhanced Mental Function: Studies show improved attention span, memory, and cognitive speed, even in short daily sessions.\n
+        3. Better Sleep Quality: Meditation techniques help quiet the mind, making it easier to fall asleep and improving sleep quality.\n
+        4. Pain Management: It helps manage chronic pain by reducing the perception of pain and changing the emotional response to it.\n
+        5. Increased Self-Awareness and Emotional Health: Regular practice can enhance self-awareness, improve self-image, and increase positive emotions.\n
+
+    </string>
+    <string name="nutrition_advice">
+        Eat a balanced, varied diet by filling half your plate with colorful fruits and vegetables, one-quarter with lean protein (fish, beans, nuts), and one-quarter with whole grains. Prioritize whole foods over processed items, limit added salt and sugar, and stay hydrated with water. Essential tips include using healthy oils like olive oil and maintaining regular meal times.
+    </string>
+    <string name="hydration_alert">
+        Hydration alert apps help you maintain optimal water intake by sending reminders to drink throughout the day, essential for energy, skin health, and weight management.\n
+        Steps for Effective Hydration Monitoring: \n
+        1. Set Regular Alarms/Reminders \n
+        2. Pair drinking water with Existing Habits  \n
+        3. Keep a reusable water bottle on your desk, in your bag, or within your line of sight to serve as a constant reminder. \n
+        4.  Invest in a smart water bottle that connects to your smartphone or use apps to track your daily fluid intake. \n
+        5. Check your urine color; it should be pale yellow or colorless. If it is dark yellow, increase your fluid intake immediately. \n
+        6. Hydrate Before Thirst \n
+    </string>
+    <string name="start_exercise">
+        1. The 5-Minute Morning Mobility Routine\n
+            a. Chest stretch in doorway: 30-second hold.\n
+            b. Upper back stretch: 30 seconds.\n
+            c. Side stretch: 30 seconds per side.\n
+            d. Cat-cow stretch: 1 minute.\n
+            e. Hip flexor stretch: 1 minute per side.\n
+            Focus: Improving posture and flexibility.\n
+    </string>
+    <string name="daily_motivation">
+        Tips to Stay Motivated.\n
+        1. Create a Routine.\n
+        2. Build Resilience.\n
+        3. Take Care of Yourself.\n
+        4. Connect and be social.\n
+    </string>
+</resources>
